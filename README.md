@@ -1,2 +1,4 @@
-# diwali_Sales_Report
-To perform exploratory data analysis (EDA) on Diwali sales data using Python libraries such as Pandas and NumPy to uncover trends, patterns, and key performance metrics.
+# Python_Diwali_Sales_Analysis
+Python project for beginners- Analyze Diwali sales data to improve customer experience and sales
+
+## Watch complete tutorial video: https://www.youtube.com/watch?v=KgCgpCIOkIs
